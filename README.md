@@ -1,4 +1,4 @@
-# MEMORATO — versão 0.4
+# MEMORATO — versão 0.5
 
 Aplicativo de flashcards responsivo, instalável como PWA e preparado para uso offline.
 
@@ -33,8 +33,15 @@ MIT — consulte o arquivo LICENSE.
 - Durante a sessão, é possível voltar à carta anterior; a avaliação anterior é desfeita para evitar contagem duplicada e permitir uma nova resposta.
 
 
-## Atualizações da versão 0.4
+## Atualizações da versão 0.5
 - A foto de perfil pode ser reposicionada e ampliada/reduzida antes de aplicar o recorte quadrado.
 - A navegação em baralhos e sub-baralhos funciona como menu cascata: toque na linha para expandir ou recolher; use **Abrir** para entrar no baralho.
 - O campo de vínculo é opcional: é possível criar baralhos independentes mesmo ao iniciar a criação pela opção de sub-baralho.
 - Textos e controles foram ampliados para melhorar a leitura em celulares.
+
+
+## Versão 0.5
+- Menu + com escolha independente entre novo baralho, nova carta e novo sub-baralho.
+- Exclusão de baralhos/sub-baralhos e cartas acessível nas respectivas telas de detalhes.
+- Identidade visual atualizada com a paleta verde, azul, vermelho, dourado, roxo e azul-claro fornecida.
+- Botões Fácil e Difícil com as cores solicitadas; fundos claro e escuro atualizados.
