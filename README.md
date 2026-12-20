@@ -1,14 +1,14 @@
-# MEMORATO — versão 0.3
+# MEMORATO — versão 0.4
 
 Aplicativo de flashcards responsivo, instalável como PWA e preparado para uso offline.
 
 ## Recursos desta versão
 - Interface mobile-first para celulares, tablets e desktop.
-- Baralhos e sub-baralhos hierárquicos, com criação a partir da tela de detalhes.
+- Baralhos e sub-baralhos hierárquicos em menu cascata expansível/recolhível; baralhos independentes podem ser criados sem vínculo obrigatório.
 - Cartas com editor de texto formatado (negrito, itálico, sublinhado e links externos).
 - Imagens locais nas cartas e ferramenta de oclusão: arraste sobre a imagem para esconder regiões na pergunta; as áreas são reveladas no verso.
 - Revisão com botões **Difícil** à esquerda e **Fácil** à direita, com repetição espaçada básica.
-- Tema claro/escuro, perfil local, estatísticas e backup JSON de exportação/importação.
+- Tema claro/escuro, perfil local com recorte e ajuste de foto antes de salvar, estatísticas e backup JSON de exportação/importação.
 - Armazenamento local via IndexedDB e funcionamento offline via Service Worker.
 
 ## Armazenamento e GitHub Pages
@@ -31,3 +31,10 @@ MIT — consulte o arquivo LICENSE.
 - Uma resposta Difícil reinicia a sequência de dias; o próximo Fácil volta para 1 dia. O intervalo nunca fica abaixo de 60 minutos nem ultrapassa 10 dias.
 - Ao concluir a sessão, o app informa a próxima revisão e permite estudar o baralho novamente antes do prazo.
 - Durante a sessão, é possível voltar à carta anterior; a avaliação anterior é desfeita para evitar contagem duplicada e permitir uma nova resposta.
+
+
+## Atualizações da versão 0.4
+- A foto de perfil pode ser reposicionada e ampliada/reduzida antes de aplicar o recorte quadrado.
+- A navegação em baralhos e sub-baralhos funciona como menu cascata: toque na linha para expandir ou recolher; use **Abrir** para entrar no baralho.
+- O campo de vínculo é opcional: é possível criar baralhos independentes mesmo ao iniciar a criação pela opção de sub-baralho.
+- Textos e controles foram ampliados para melhorar a leitura em celulares.
