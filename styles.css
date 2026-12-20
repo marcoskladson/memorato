@@ -56,3 +56,5 @@ body.dark .editor-toolbar button:active,body.dark .occlusion-tools button.active
 .mini-delete{color:#c34a4a!important}
 body.dark .deck-stat-row{background:#122c50;border-color:#234269}
 @media(max-width:420px){.deck-stat-row{grid-template-columns:minmax(0,1fr) 70px 34px;gap:8px;padding:11px}.deck-stat-row strong{font-size:12px}.deck-stat-row small{font-size:10px}}
+
+.study-navigation{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:12px}.study-navigation button{min-height:42px;padding:10px 16px;border-radius:12px;font:800 13px Nunito;cursor:pointer}.study-navigation [hidden]{display:none!important}
