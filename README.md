@@ -24,9 +24,10 @@ Envie o conteúdo desta pasta para a raiz do repositório GitHub e habilite GitH
 MIT — consulte o arquivo LICENSE.
 
 
-## Revisão espaçada (v5)
+## Revisão espaçada (v6)
 - Cada carta recebe seu próprio prazo de revisão.
-- Ao marcar Fácil, os intervalos avançam por 1, 3, 7, 14, 30, 60 dias e assim por diante.
-- Ao marcar Difícil, a carta retorna em 10 minutos, 30 minutos, 1 hora ou 1 dia, conforme a sequência de dificuldades.
+- Ao marcar **Difícil**, a carta retorna após 60 minutos. Uma nova resposta Difícil mantém o prazo de 60 minutos.
+- Ao marcar **Fácil**, a próxima revisão avança em uma escada de 1 a 10 dias: 1, 2, 3, 4, 5, 6, 7, 8, 9 e 10 dias.
+- Uma resposta Difícil reinicia a sequência de dias; o próximo Fácil volta para 1 dia. O intervalo nunca fica abaixo de 60 minutos nem ultrapassa 10 dias.
 - Ao concluir a sessão, o app informa a próxima revisão e permite estudar o baralho novamente antes do prazo.
 - Durante a sessão, é possível voltar à carta anterior; a avaliação anterior é desfeita para evitar contagem duplicada e permitir uma nova resposta.
