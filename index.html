@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#08295d"><meta name="description" content="Memorato — estude, memorize e conquiste.">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <title>MEMORATO — Estude. Memorize. Conquiste.</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Memorato início"><span class="brand-mark">m</span><span>MEMO<span class="yellow">RATO</span></span></a>
+      <div class="top-actions"><button class="icon-btn" id="themeBtn" aria-label="Alternar tema" title="Alternar tema">☾</button><button class="avatar" id="mascotBtn" title="Oi! Vamos estudar?" aria-label="Mascote Memorato">🐭</button></div>
+    </header>
+    <main id="mainContent">
+      <section class="view active" id="homeView">
+        <div class="hero"><div><p class="eyebrow">SEU ESPAÇO DE APRENDIZAGEM</p><h1>Olá! Vamos<br><span class="blue-text">memorizar</span> hoje?</h1><p class="muted">Um pouco todos os dias faz diferença.</p></div><div class="hero-mouse" aria-hidden="true">🐭<span>✦</span></div></div>
+        <div class="stats-grid"><article class="stat-card"><span class="stat-icon blue-bg">▤</span><strong id="totalCards">0</strong><small>Cartas</small></article><article class="stat-card"><span class="stat-icon green-bg">✓</span><strong id="masteredCards">0</strong><small>Dominadas</small></article><article class="stat-card"><span class="stat-icon red-bg">!</span><strong id="dueCards">0</strong><small>Para revisar</small></article></div>
+        <div class="section-heading"><div><p class="eyebrow">SEU PROGRESSO</p><h2>Continue de onde parou</h2></div><button class="text-btn" data-go="decks">Ver tudo</button></div>
+        <div id="homeDecks" class="deck-list"></div>
+        <button class="primary-btn wide" id="quickStudyBtn">▶ &nbsp; Começar revisão</button>
+      </section>
+      <section class="view" id="decksView">
+        <div class="page-heading"><div><p class="eyebrow">ORGANIZE SEUS ESTUDOS</p><h1>Meus baralhos</h1><p class="muted">Separe seus conteúdos por temas e assuntos.</p></div><button class="round-add" id="addDeckBtn" aria-label="Criar baralho">＋</button></div>
+        <div class="search-wrap"><span>⌕</span><input id="deckSearch" placeholder="Buscar baralhos..." aria-label="Buscar baralhos"></div>
+        <div id="allDecks" class="deck-list"></div>
+      </section>
+      <section class="view" id="studyView">
+        <div class="study-top"><button class="back-btn" id="exitStudy">‹</button><div><p class="eyebrow" id="studyDeckName">REVISÃO</p><strong id="studyCount">0 / 0</strong></div><button class="icon-btn" id="shuffleBtn" title="Embaralhar">⤨</button></div>
+        <div class="progress-track"><div id="studyProgress"></div></div>
+        <div class="flashcard" id="flashcard" role="button" tabindex="0" aria-label="Toque para revelar a resposta"><div class="card-face"><span class="card-label" id="faceLabel">PERGUNTA</span><div class="card-content" id="cardFront">Tudo pronto para estudar?</div><div class="card-hint">Toque na carta para virar <span>↻</span></div></div></div>
+        <div class="rating-actions" id="ratingActions" hidden><button class="rating-btn easy" id="easyBtn">✓ <span>Fácil</span></button><button class="rating-btn hard" id="hardBtn">× <span>Difícil</span></button></div>
+        <p class="study-note" id="studyNote">Escolha um baralho para começar sua revisão.</p>
+      </section>
+      <section class="view" id="settingsView">
+        <div class="page-heading"><div><p class="eyebrow">SEUS DADOS, SUAS REGRAS</p><h1>Configurações</h1></div></div>
+        <article class="settings-card"><h3>Backup e transferência</h3><p class="muted">Exporte seus baralhos para guardar uma cópia ou importe um backup em outro dispositivo.</p><div class="button-row"><button class="secondary-btn" id="exportBtn">⇩ Exportar backup</button><button class="secondary-btn" id="importBtn">⇧ Importar backup</button><input type="file" id="importFile" accept="application/json" hidden></div></article>
+        <article class="settings-card"><h3>Privacidade e armazenamento</h3><p class="muted">Seus baralhos ficam armazenados neste dispositivo. Nenhuma conta é necessária. Faça backups periódicos para evitar perda de dados.</p><span class="local-pill">● Armazenamento local ativo</span></article>
+        <article class="settings-card"><h3>Sobre o Memorato</h3><p class="muted">Estude. Memorize. Conquiste.</p><small>Versão inicial · Código aberto · MIT</small></article>
+      </section>
+    </main>
+    <nav class="bottom-nav" aria-label="Navegação principal"><button class="nav-item active" data-view="homeView"><span>⌂</span>Início</button><button class="nav-item" data-view="decksView"><span>▤</span>Baralhos</button><button class="nav-create" id="navAddBtn" aria-label="Adicionar">＋</button><button class="nav-item" data-view="studyView"><span>▣</span>Estudar</button><button class="nav-item" data-view="settingsView"><span>⚙</span>Mais</button></nav>
+  </div>
+  <dialog id="deckDialog" class="modal"><form id="deckForm"><div class="modal-head"><div><p class="eyebrow">ORGANIZAÇÃO</p><h2 id="deckDialogTitle">Novo baralho</h2></div><button type="button" class="close-btn" data-close="deckDialog">×</button></div><label>Nome do baralho<input id="deckName" required maxlength="60" placeholder="Ex.: Matemática básica"></label><label>Ícone<select id="deckIcon"><option>📘</option><option>➗</option><option>🧪</option><option>🌎</option><option>📚</option><option>🧠</option><option>🗣️</option><option>🎨</option></select></label><label>Sub-baralho de<select id="deckParent"><option value="">Nenhum (baralho principal)</option></select></label><div class="modal-actions"><button type="button" class="secondary-btn" data-close="deckDialog">Cancelar</button><button class="primary-btn">Salvar baralho</button></div></form></dialog>
+  <dialog id="cardDialog" class="modal"><form id="cardForm"><div class="modal-head"><div><p class="eyebrow">CRIE SEU CONTEÚDO</p><h2 id="cardDialogTitle">Nova carta</h2></div><button type="button" class="close-btn" data-close="cardDialog">×</button></div><label>Baralho<select id="cardDeck" required></select></label><label>Frente da carta<textarea id="cardFrontInput" rows="3" required placeholder="Digite a pergunta ou conceito..."></textarea></label><label>Verso da carta<textarea id="cardBackInput" rows="3" required placeholder="Digite a resposta..."></textarea></label><label>Imagem (opcional)<input type="file" id="cardImage" accept="image/*"><small>Imagem armazenada localmente no dispositivo.</small></label><div id="imagePreview" class="image-preview"></div><div class="modal-actions"><button type="button" class="secondary-btn" data-close="cardDialog">Cancelar</button><button class="primary-btn">Salvar carta</button></div></form></dialog>
+  <dialog id="deckDetailDialog" class="modal detail-modal"><div class="modal-head"><div><p class="eyebrow">SEU CONTEÚDO</p><h2 id="detailTitle">Baralho</h2></div><button type="button" class="close-btn" data-close="deckDetailDialog">×</button></div><div class="detail-actions"><button class="primary-btn" id="detailStudyBtn">▶ Estudar</button><button class="secondary-btn" id="detailAddCardBtn">＋ Nova carta</button></div><div id="detailCards" class="detail-cards"></div><button class="danger-link" id="deleteDeckBtn">Excluir baralho</button></dialog>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body></html>
