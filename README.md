@@ -1,4 +1,4 @@
-# MEMORATO — versão 0.5
+# MEMORATO — versão 0.12
 
 Aplicativo de flashcards responsivo, instalável como PWA e preparado para uso offline.
 
@@ -7,8 +7,9 @@ Aplicativo de flashcards responsivo, instalável como PWA e preparado para uso o
 - Baralhos e sub-baralhos hierárquicos em menu cascata expansível/recolhível; baralhos independentes podem ser criados sem vínculo obrigatório.
 - Cartas com editor de texto formatado (negrito, itálico, sublinhado e links externos).
 - Imagens locais nas cartas e ferramenta de oclusão: arraste sobre a imagem para esconder regiões na pergunta; as áreas são reveladas no verso.
+- Nas cartas de oclusão, é possível recortar a imagem antes de salvar e inserir textos curtos sobre a imagem, com cor, tamanho e posicionamento por arraste. A imagem original permanece no verso.
 - Revisão com botões **Difícil** à esquerda e **Fácil** à direita, com repetição espaçada básica.
-- Tema claro/escuro, perfil local com recorte e ajuste de foto antes de salvar, estatísticas e backup JSON de exportação/importação.
+- Tema claro/escuro com ajustes de contraste nos controles principais, perfil local com recorte e ajuste de foto antes de salvar, estatísticas e backup JSON de exportação/importação.
 - Armazenamento local via IndexedDB e funcionamento offline via Service Worker.
 
 ## Armazenamento e GitHub Pages
@@ -56,8 +57,13 @@ MIT — consulte o arquivo LICENSE.
 - Paleta visual atualizada conforme solicitado.
 
 
-## Atualização 0.11
+## Atualização 0.12
 - Microanimação de virar e desvirar a carta ao tocar ou usar Enter/Espaço.
 - Transições discretas em botões, cartões, navegação e barras de progresso.
 - Animações leves em CSS, sem bibliotecas ou imagens adicionais.
 - Respeito à preferência do sistema por movimento reduzido.
+
+
+## Atualizações da versão 0.12
+- Ajuste de contraste no modo escuro para o texto e o símbolo de avançar em “Começar revisão”, além dos símbolos de adição.
+- Ferramentas de recorte e inserção de textos em imagens de cartas de oclusão.
