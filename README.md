@@ -47,10 +47,17 @@ MIT — consulte o arquivo LICENSE.
 - Botões Fácil e Difícil com as cores solicitadas; fundos claro e escuro atualizados.
 
 
-## Atualização 0.9
+## Atualização 0.10
 - Editor de cartas com controles de tamanho de fonte, cor do texto e cor de destaque.
 - Negrito com peso visual reforçado.
 - Tipo de carta selecionável: comum ou oclusão de imagem.
 - Cartas de oclusão exibem a imagem mascarada na frente e a imagem original automaticamente no verso.
 - Pré-visualização e imagem de estudo ampliadas e responsivas.
 - Paleta visual atualizada conforme solicitado.
+
+
+## Atualização 0.11
+- Microanimação de virar e desvirar a carta ao tocar ou usar Enter/Espaço.
+- Transições discretas em botões, cartões, navegação e barras de progresso.
+- Animações leves em CSS, sem bibliotecas ou imagens adicionais.
+- Respeito à preferência do sistema por movimento reduzido.
