@@ -45,3 +45,12 @@ MIT — consulte o arquivo LICENSE.
 - Exclusão de baralhos/sub-baralhos e cartas acessível nas respectivas telas de detalhes.
 - Identidade visual atualizada com a paleta verde, azul, vermelho, dourado, roxo e azul-claro fornecida.
 - Botões Fácil e Difícil com as cores solicitadas; fundos claro e escuro atualizados.
+
+
+## Atualização 0.8
+- Editor de cartas com controles de tamanho de fonte, cor do texto e cor de destaque.
+- Negrito com peso visual reforçado.
+- Tipo de carta selecionável: comum ou oclusão de imagem.
+- Cartas de oclusão exibem a imagem mascarada na frente e a imagem original automaticamente no verso.
+- Pré-visualização e imagem de estudo ampliadas e responsivas.
+- Paleta visual atualizada conforme solicitado.
