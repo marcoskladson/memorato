@@ -182,3 +182,11 @@ body.dark .deck-stat-row{background:#17230D;border-color:#35452B}
 body.dark .deck-stat-row>b{color:#F7CB45}
 body.dark .empty-state{background:#17230D;border-color:#41648B;color:#B8C9D9}
 body.dark .empty-state b{color:#E4F2E6}
+
+/* Ajustes de alinhamento e edição de baralhos — v0.7 */
+.bottom-nav{left:50%;transform:translateX(-50%);width:min(100%,1040px);justify-content:space-evenly;margin:0 auto}
+.nav-create{display:flex;align-items:center;justify-content:center;line-height:1;padding:0;position:relative;text-align:center}
+.nav-create::first-letter{line-height:1}
+.deck-icon.none-icon{font-size:0}
+#deckIcon{font-size:17px}
+@media(min-width:760px){.bottom-nav{left:50%;transform:translateX(-50%);width:min(100%,1040px)}}
