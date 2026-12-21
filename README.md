@@ -47,7 +47,7 @@ MIT — consulte o arquivo LICENSE.
 - Botões Fácil e Difícil com as cores solicitadas; fundos claro e escuro atualizados.
 
 
-## Atualização 0.8
+## Atualização 0.9
 - Editor de cartas com controles de tamanho de fonte, cor do texto e cor de destaque.
 - Negrito com peso visual reforçado.
 - Tipo de carta selecionável: comum ou oclusão de imagem.
